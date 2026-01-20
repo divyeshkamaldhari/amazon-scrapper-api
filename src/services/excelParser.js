@@ -4,7 +4,7 @@ const fs = require('fs');
 
 // Column name variations (case-insensitive)
 const UPC_VARIATIONS = ['upc', 'upc_code', 'upc code', 'upccode', 'product upc', 'item upc', 'barcode', 'ean', 'gtin'];
-const BRAND_VARIATIONS = ['brand', 'brand name', 'brandname', 'manufacturer', 'product brand', 'vendor', 'supplier'];
+const BRAND_VARIATIONS = ['brand', 'brand name', 'brandname', 'manufacturer', 'product brand', 'vendor', 'supplier', 'zoro_brand_name', 'brand_name'];
 
 /**
  * Parse Excel file and extract UPC data
